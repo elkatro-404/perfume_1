@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">YOUR BRAND NAME fragrance atelier</title>
+  <desc id="desc">A luxury atelier table with perfume ingredients, blotters, glass bottles, and handwritten formulas.</desc>
+  <defs>
+    <linearGradient id="story-bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff8ed"/>
+      <stop offset=".56" stop-color="#e9d8c2"/>
+      <stop offset="1" stop-color="#7a1f3d"/>
+    </linearGradient>
+    <filter id="story-shadow"><feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#190f0c" flood-opacity=".26"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#story-bg)"/>
+  <path d="M0 602 C188 530 290 651 472 584 C660 515 771 348 1200 411 L1200 900 L0 900 Z" fill="#231814" opacity=".12"/>
+  <g filter="url(#story-shadow)">
+    <rect x="130" y="170" width="590" height="462" rx="6" fill="#fffaf3" opacity=".86"/>
+    <line x1="184" y1="262" x2="656" y2="262" stroke="#b68c4d" stroke-width="3" opacity=".42"/>
+    <line x1="184" y1="338" x2="596" y2="338" stroke="#3b2b25" stroke-width="2" opacity=".18"/>
+    <line x1="184" y1="414" x2="656" y2="414" stroke="#3b2b25" stroke-width="2" opacity=".18"/>
+    <rect x="744" y="246" width="174" height="382" rx="42" fill="#7a1f3d" opacity=".9"/>
+    <rect x="780" y="318" width="102" height="132" rx="4" fill="#fff6e8"/>
+    <rect x="790" y="139" width="82" height="108" rx="16" fill="#19110f"/>
+    <rect x="807" y="94" width="48" height="54" rx="9" fill="#0f0b09"/>
+    <ellipse cx="916" cy="656" rx="230" ry="42" fill="#100b09" opacity=".18"/>
+    <circle cx="947" cy="274" r="82" fill="#e1b850" opacity=".74"/>
+    <circle cx="1005" cy="502" r="112" fill="#284f3e" opacity=".72"/>
+    <path d="M946 706 C898 668 883 596 918 545 C985 582 1011 661 946 706 Z" fill="#a94761"/>
+  </g>
+</svg>

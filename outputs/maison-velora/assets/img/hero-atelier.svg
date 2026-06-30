@@ -1,0 +1,45 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">YOUR BRAND NAME perfume atelier hero scene</title>
+  <desc id="desc">An editorial luxury fragrance scene with perfume bottles, marble, botanicals, and warm studio light.</desc>
+  <defs>
+    <linearGradient id="hero-bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#120d0b"/>
+      <stop offset=".42" stop-color="#33131c"/>
+      <stop offset=".72" stop-color="#6f203a"/>
+      <stop offset="1" stop-color="#d2a053"/>
+    </linearGradient>
+    <radialGradient id="hero-light" cx=".75" cy=".18" r=".64">
+      <stop offset="0" stop-color="#fff1cd" stop-opacity=".86"/>
+      <stop offset=".36" stop-color="#d6a75b" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#120d0b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hero-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="32" stdDeviation="34" flood-color="#050303" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#hero-bg)"/>
+  <rect width="1600" height="1000" fill="url(#hero-light)"/>
+  <path d="M0 715 C230 592 409 675 638 587 C851 506 932 324 1600 404 L1600 1000 L0 1000 Z" fill="#fff4e3" opacity=".12"/>
+  <path d="M1004 0 L1600 0 L1600 1000 L1190 1000 C1289 723 1255 397 1004 0 Z" fill="#fff8ec" opacity=".1"/>
+  <g filter="url(#hero-shadow)">
+    <ellipse cx="1054" cy="850" rx="342" ry="58" fill="#060303" opacity=".36"/>
+    <rect x="914" y="196" width="260" height="642" rx="44" fill="#2c1118" stroke="#fff4df" stroke-opacity=".28" stroke-width="6"/>
+    <path d="M946 229 C1007 247 1076 246 1144 224 L1144 802 C1084 825 1012 825 946 800 Z" fill="#8b2542" opacity=".86"/>
+    <path d="M986 256 C967 397 964 609 1010 798 L966 798 C947 789 938 773 938 750 L938 295 C938 274 953 259 986 256 Z" fill="#fff" opacity=".18"/>
+    <rect x="964" y="460" width="162" height="132" rx="4" fill="#fffaf3" opacity=".92"/>
+    <text x="1045" y="522" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#211613">Aurelia</text>
+    <text x="1045" y="558" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#705d50">YOUR BRAND NAME</text>
+    <rect x="978" y="86" width="136" height="118" rx="18" fill="#17100e" stroke="#e2bd73" stroke-width="5" stroke-opacity=".62"/>
+    <rect x="1015" y="36" width="60" height="58" rx="10" fill="#0e0a09"/>
+    <rect x="850" y="680" width="132" height="178" rx="30" fill="#e9d0a4" opacity=".72"/>
+    <rect x="1185" y="598" width="128" height="250" rx="30" fill="#174338" opacity=".76"/>
+  </g>
+  <g opacity=".75">
+    <path d="M736 713 C685 662 683 575 738 541 C779 602 797 659 736 713 Z" fill="#e9c56d"/>
+    <path d="M1300 331 C1243 303 1228 234 1265 190 C1327 228 1346 285 1300 331 Z" fill="#fff1dc" opacity=".58"/>
+    <path d="M1390 704 C1320 685 1271 624 1304 568 C1389 584 1443 642 1390 704 Z" fill="#ba6b49" opacity=".74"/>
+    <circle cx="816" cy="338" r="8" fill="#f7d998"/>
+    <circle cx="1340" cy="191" r="6" fill="#f7d998"/>
+    <circle cx="758" cy="559" r="5" fill="#fff7ea"/>
+  </g>
+</svg>

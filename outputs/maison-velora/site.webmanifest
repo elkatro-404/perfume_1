@@ -1,0 +1,15 @@
+﻿{
+  "name": "Hakim shop",
+  "short_name": "Brand",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fffaf3",
+  "theme_color": "#11100f",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
